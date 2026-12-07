@@ -23,7 +23,7 @@ export const experience = [
     location: 'Bahawalpur, Pakistan · On-site',
     points: [
       'Shipped a config-driven AI chatbot (FastAPI + Groq) with LLM-based intent detection for automated lead qualification — demoed and confirmed working by company leadership.',
-      'Built a voice bot using Deepgram STT for speech input and browser-native TTS for spoken responses, connected to the chatbot backend. [ADD METRIC: e.g., latency or test accuracy]',
+      'Built a voice bot using Deepgram STT for speech input and browser-native TTS for spoken responses, connected to the chatbot backend.',
       'Built stateful multi-agent systems with LangGraph using Planner, Researcher, and Writer roles for orchestrated task execution.',
       'Engineered a legal/constitutional RAG pipeline using ChromaDB, SentenceTransformers, and Groq Llama 3.1.',
     ],
@@ -63,10 +63,10 @@ export const projects = [
   {
     id: 2,
     title: 'QM Logics AI Assistant',
-    description: 'Production chat agent for QM Logics\' company site — answers from verified company data, dynamic lead qualification via AI intent detection (not keyword matching), speech-in and speech-out voice interface, and a config-driven architecture that serves a different client by swapping two files. [ADD METRIC: e.g., X of Y test questions answered correctly]',
+    description: 'Production chat agent for QM Logics\' company site — answers from verified company data, dynamic lead qualification via AI intent detection (not keyword matching), speech-in and speech-out voice interface, and a config-driven architecture that serves a different client by swapping two files.',
     tech: ['FastAPI', 'Groq', 'Deepgram STT', 'Browser TTS', 'JavaScript'],
-    github: null, // [ADD REPO OR DEMO LINK]
-    live: null, // [ADD LIVE DEMO LINK OR VIDEO]
+    github: null,
+    live: null,
     image: '/images/projects/qm-ai-assistant.png',
   },
   {
